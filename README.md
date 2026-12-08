@@ -1,4 +1,8 @@
-# EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
+# EXPERIMENT 06 CONFIGURING INDOOR GATEWAY FOR LORAWAN
+
+### NAME: isaivanan j
+### REG NO: 212225043003
+### DEPT:BE CSE
 
 ## Aim: 
 
@@ -44,12 +48,9 @@ then with SOLID RED and BLINKING BLUE together
 ➢ ETH LED: This LED shows the ETH interface connection status.
 ## Procedure :
 
-The LPS8 is configured as a WiFi Access Point by factory default. You can access and configure the LPS8 after connecting to its WiFi network, or via its WAN Ethernet port.
-1. Connect via WiFi
+![image](https://github.com/user-attachments/assets/f80ab109-d131-4787-a06c-c8091e5674b2)
 
-![image](https://github.com/user-attachments/assets/ef24dd5e-7283-491b-a5b9-06803d8d62d9)
-
-2. At the first boot of LPS8, it will auto-generate a WiFi network called dragino-xxxxxx with password: dragino+dragino
+ 2. At the first boot of LPS8, it will auto-generate a WiFi network called dragino-xxxxxx with password: dragino+dragino
 You can use a PC to connect to this WiFi network. The PC will get an IP address of 10.130.1.xxx and the LPS8 has the default IP 10.130.1.1.
 
 3. Connect via Ethernet with DHCP IP from router
@@ -68,6 +69,9 @@ You can use a PC to connect to this WiFi network. The PC will get an IP address 
 5. Configuring Network Connection to Gateway
 You can use any of the methods mentioned above to connect the Gateway to WiFi Network. The LPS8 is configured as a WiFi Access Point by factory default. So I followed the first method to connect to the network.
 
+5. Configuring Network Connection to Gateway
+You can use any of the methods mentioned above to connect the Gateway to WiFi Network. The LPS8 is configured as a WiFi Access Point by factory default. So I followed the first method to connect to the network.
+
 The Gateway will generate WiFi access point called dragino-xxxxxx with password: dragino+dragino. Connect to that Access point by entering the password.
 
 6.After successful connection, open any of the Web Browser. Then browse to the following IP: 10.130.1.1. A web page like the below will appear.
@@ -81,7 +85,6 @@ Enter the User Name: root & Password: dragino. Then hit enter. A webpage like be
 7.The login page will show internet connectivity status. If it is connected to the internet, it is wifi or ethernet. The webpage will also show the status of LoRaWAN connection, the LoRa connection, and the Access point connection.At this moment the Dragino LPS8 LoRaWAN Indoor Gateway doesn’t have an internet connection. So, first, we need to configure the LPS8 as a WiFi client by providing the Wifi credentials.
 
 8.Go to the network, then click on WiFi.
-
 ![image](https://github.com/user-attachments/assets/413e2e88-8a17-455b-a5c5-6cb6ded5ff76)
 
 
@@ -98,7 +101,6 @@ Enter the User Name: root & Password: dragino. Then hit enter. A webpage like be
 11.Now you will get the following response as green. Congratulations, your Gateway is connected to the WiFi Network.
 
 ![image](https://github.com/user-attachments/assets/3ac3559b-1fbc-4f0b-adf9-bd31c071bcab)
-
 Now uncheck the above Enable WiFi access point option and click on the save and apply button. This will disable the Access Point. At this time you need to find the IP Address of your Gateway. You can get the IP Address from your WiFi Router Login page.
 
 12. Configuring Gateway Frequency & Gateway IDNow, we need to setup the LoRa frequency. To do that go to the LoRa option as shown in the image below.
@@ -112,6 +114,7 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 16.Copy the Gateway ID as this will be required later. Then select the LoRaWAN Server as The Things Network . Select the server address  https://iot.saveetha.in
 
+
 ![image](https://github.com/user-attachments/assets/540c1f70-d212-4ee4-b757-357ce45946c1)
 
 17.Click on save & apply. So finally the setting up of LPS8 Dragino LoRaWAN Gateway completes.
@@ -119,10 +122,4 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
-
-
-
-
-## Result: 
-The Dragino LPS8 Indoor LoRaWAN Gateway was successfully configured and connected.
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fcc48c8e-38e1-4ab9-b84d-f5eed4cd3554" />
